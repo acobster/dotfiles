@@ -1,0 +1,20 @@
+{
+ "data_dir": "/home/tamayo/projects/Strata-data",
+ "installs": [
+  "/home/tamayo/projects/Strata"
+ ],
+ "calibration": {
+  "NVIDIA GeForce RTX 5070 Laptop GPU|12GB|AMD Ryzen 9 7940HS w/ Radeon 780M Graphics|92GB|qwen3.8-flash-next-iq2_xs|32768|text": {
+   "settings": {
+    "--pcie-frac": "0.35",
+    "--spec-min-p": "0.70",
+    "--pool-workers": "5",
+    "--adapt-every": "1",
+    "--adapt-swaps": "80",
+    "--adapt-decay": "0.97"
+   },
+   "tok_s": 29.4,
+   "date": "2026-10-12"
+  }
+ }
+}

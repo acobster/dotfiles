@@ -94,6 +94,7 @@
 
   home.file.".pi/agent/extensions/emoji-spinner".source = ./pi/agent/extensions/emoji-spinner;
   home.file.".pi/docs".source = "${pkgs.pi-coding-agent}/lib/node_modules/pi-monorepo/docs";
+  home.file.".config/strata/settings.json".source = ./strata/settings.json;
 
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (pkgs.lib.getName pkg) [
     "claude-code"
