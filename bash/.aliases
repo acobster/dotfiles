@@ -79,6 +79,7 @@ alias d='git diff'
 # be nice to me when i make typos ok plz
 alias tig='git'
 alias gr='grep --exclude-dir=.git -r'
+alias gm='git l main..'
 
 # Stack Exchange code snippetz
 alias socode='sed "s/^/    /"|x'
