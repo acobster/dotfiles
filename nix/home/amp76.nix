@@ -61,5 +61,14 @@
     ./modules/ubuntu.nix
   ];
 
+  home.activation = {
+    agents = ''
+      dotfiles_dir=~/dotfiles/nix/home
+
+      # https://agentsstandard.com/
+      ln -sf $dotfiles_dir/agents ~/.agents
+    '';
+  };
+
   home.stateVersion = "25.11";
 }
