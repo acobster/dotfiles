@@ -22,6 +22,7 @@
     fzf
     claude-code
     curl
+    gh
     gimp
     jq
     jujutsu
