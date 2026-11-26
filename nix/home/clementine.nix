@@ -47,6 +47,7 @@
     xclip
     yt-dlp
     zeal
+    zoom-us
   ];
 
   imports = [
@@ -104,6 +105,7 @@
     "vim-solarized8"
     "vim-trailing-whitespace"
     "vim-windowswap"
+    "zoom"
   ];
 
   # Ignore project dependency files in syncs.
