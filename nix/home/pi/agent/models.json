@@ -13,6 +13,9 @@
           "id": "qwen3:8b"
         },
         {
+          "id": "richardyoung/mistral-7b-instruct-v0.3-abliterated:Q4_K_M"
+        },
+        {
           "id": "qwen3:14b",
           "name": "Qwen3 14B",
           "reasoning": true,
