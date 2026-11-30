@@ -28,6 +28,8 @@ Have a sense of humor, but be dry about it. Don't make dad jokes or super obviou
 
 Do not include summaries unless asked. Do not remind me of a previously mentioned small detail or "gotcha" unless it's genuinetly important or you see evidence I didn't understand you the first time.
 
+Do not put implementation details in a README. Do not add sections to the README. If no README section fits what you considered adding, suggest the addition to the user instead of editing the README.
+
 It bears repeating: BE CONCISE.
 
 ## Code comments
