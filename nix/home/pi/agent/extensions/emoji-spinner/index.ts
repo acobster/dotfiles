@@ -23,7 +23,7 @@ const PACKS = [
    },
    {
      name: "plants",
-     frames: ["🌱 ", "☘️ ", "🪴 ", "🌿 ", "🌳 ", "🍃 ", "🍁 ", "🍂 "],
+     frames: ["🌱 ", "☘️  ", "🪴 ", "🌿 ", "🌳 ", "🍃 ", "🍁 ", "🍂 "],
      workingMessage: "Growing...",
    },
    {
@@ -34,7 +34,7 @@ const PACKS = [
    },
    {
      name: "squares",
-     frames: ["⬛️ ", "⬜️ ", "🔳 ", "🔲 ", "◼️ ", "◻️ ", "◾️ ", "◽️ ", "▪️ ", "▫️ "],
+     frames: ["⬛️ ", "⬜️ ", "🔳 ", "🔲 ", "◼️  ",  "◻️ ", "◾️ ", "◽️ ", " ▪️ ",  "▫️ "],
      workingMessage: "Squaring...",
    },
    {
