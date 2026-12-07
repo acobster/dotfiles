@@ -48,7 +48,8 @@ alias minute='date +%Y%m%d%I%M'
 alias hour='date +%Y%m%d%I'
 alias day='date +%Y%m%d'
 alias gigs='du . -h | grep "[0-9]\+\(\.[0-9]\+\)G"'
-alias cpkey='cat ~/.ssh/id_ed25519.pub | x'
+# See: https://bauer.codes/post/2026/12/post-quantum-github-ssh/
+alias cpkey='cat ~/.ssh/id_ecdsa.pub | x'
 
 # programs
 alias yt='yt-dlp'
